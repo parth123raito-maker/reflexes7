@@ -48,9 +48,3 @@
 # print(cities[0:4])
 # print_len(cities)
 # 
-# print("hello\npa\"r\"th")
-
-
-  
-
-

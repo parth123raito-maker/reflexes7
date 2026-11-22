@@ -1,7 +1,7 @@
 # nums = (1,2,4,6,11,20)
 # for el in nums:
-#     # print(el ** 2)
-#     print(el, end = "  "
+#      print(el ** 2)
+#     print(el, end = "  ")
 
 # n = int(input("enter a number: "))
 # add = 0
@@ -56,7 +56,6 @@
 #         print("count:", pos_count)
 
 # table
-# n = 0
 # n = int(input("enter a number: "))
 # for el in range(1,11,1):
 #     print("table:", el * n)
@@ -73,6 +72,7 @@
         
 #         print("char is:", num)
 #         # break '''only gives m'''
+
 # # ask input
 # while True:
 #     num = int(input("enter number: "))
@@ -82,6 +82,7 @@
 # else:
 #     print("not found")
 # 
+# addition
 # add = 0
 # for el in range(1,21):
 #     print("skip")
@@ -99,16 +100,15 @@
 # else:
 #     print("found it", end = " ")
 
-# table of num with continnue statement
+# table of num with continue statement
 # n = int(input("enter number: "))
-
 # i = 0
 # while i <= 15:
 #     if 11 <= i <= 15:
 #         continue
 #     print("table:", i * n)
 #     i += 1
-
+# 
 # print info in the list
 # student = []
 # student.append(input("enter name: "))
@@ -153,13 +153,12 @@
 # positive, negative or zero using an if...elif...else statement
 
 # num = int(input("enter number: "))
-
-
 # if num > 0:
 #     print("POSITIVE:", num)
 # elif num < 0:
 #     print("NEGATIVE:", num)
 # elif num == 0:
+#     print("zero:", num)
 
 # for num in range(1,21):
 #     if num % 3 == 0:
@@ -168,11 +167,6 @@
 #         break
 #     print(num)
 
-# Write a Python program to display the numbers from 1 to 20, skipping multiples of 3 using the
-# continue statement. Stop the loop when the number reaches 17 using the break statement
-#     print("zero:", num)
-# else:
-#     print("imag no")
 # 
 # numbers = [2, 4, 6, 7, 9]
 # x = 7
@@ -190,14 +184,13 @@
 # c = 0
 # while c < n:
 #     a= b
-#     b=c
+#     b= c
 #     c= a + b
   
 #     print(c, end = " ")
 #     c += 1
 # 
 # prime no checker
-
 # num = int(input("enter a number: "))
 
 # if num == 1:
@@ -209,6 +202,8 @@
 #             break
 #         else:
 #             print("prime no")
+
+# 
 # swapping of two variables
 # a = 1
 # b = 2
