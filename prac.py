@@ -176,20 +176,19 @@
 #   break
 #  print("found...", idx)
 #  idx += 1
-# 
-# faboccini series
-# n = int(input("enter a number: "))
+
+#  faboccini number series
+# n = int(input("enter number: "))
 # a = 0
 # b = 1
 # c = 0
 # while c < n:
-#     a= b
-#     b= c
-#     c= a + b
-  
-#     print(c, end = " ")
-#     c += 1
-# 
+#     a = b
+#     b = c
+#     c = a + b
+#     print(a)
+#     c += 0
+
 # prime no checker
 # num = int(input("enter a number: "))
 
