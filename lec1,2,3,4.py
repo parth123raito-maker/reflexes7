@@ -114,12 +114,12 @@
 # # angle = int(input("Enter angle: "))
 # # print("vertical component =", force * math.sin(math.radians(angle)))
 # 000
-# # import random
+# import random
 
-# # # a = random.randint(5,10)
-# # # a = random.randrange(7,15)
-# # a = random.random()
-# # print(a)
+# a = random.randint(5,10)
+# a = random.randrange(7,15)
+# a = random.random()
+# print(a)
 # 000
 # # import random
 
@@ -234,4 +234,3 @@
 # print(math.sin((math.pi/6)))
 # 000
 
-END CODE

@@ -31,7 +31,7 @@
 #      print("found it=", idx)
 #      break
 #     idx += 1
-# print("end code")
+# print("end")
 # 
 # nums = (1, 4, 9, 16, 100, 906, 49, 64, 81, "a", 89)
 # x = 1
@@ -71,13 +71,14 @@
 # idx += 1
 # 
 # nums = (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)
-# x = 36
+# x = 49
 # idx = 0
-# for num in nums:
-#     if num == 64:
-#         print("found:", idx)
-#         break
+# for el in nums:
+#     if el == x:
+#          break
+#     print(idx)
 #     idx += 1
+# print("above is ans:", idx - 1)
 # 
 # for el in range(9,12,2):
 #     print(el)
