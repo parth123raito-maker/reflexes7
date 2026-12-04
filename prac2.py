@@ -18,5 +18,3 @@
 # print(list)
 # list.insert(4, 120)
 # print(list)
-
-

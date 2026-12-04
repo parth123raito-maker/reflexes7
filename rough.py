@@ -2,13 +2,15 @@
 # # print(random.randint(1,200)
 # avg = 0
 # for i in range(1,5):
-#     avg += i/2
+#     avg = i/2
 # else:
 #     print(avg)
 
 # for el in range(12,145):
 #     if el % 12 == 0:
 #         print(el)
+
+
 # n = int(input("enter number: "))
 # a = 0
 # b = 1
@@ -19,6 +21,8 @@
 #  c = a + b
 # print(c, end="")
 # c += 1
+
+# prime no
 # n = int(input("enter number: "))
 # if n == 1:
 #     print("not prime")
@@ -32,10 +36,10 @@
 
 # a = "    program "
 # print(a.strip())
+
 # import math 
 # a= int(input("enter 1st: "))
 # b= int(input("enter 2nd: "))
-
 # print(math.fabs(a-b))
 
 # num = int(input("enter number: "))
@@ -63,14 +67,7 @@
 #     if i % 5 == 0:
 #         continue
 #     print(i)
-# FINDING NUMBER
-# num = (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)
-# x = 64
-# for el in num:
-#     if el == x:
-#         break
-#     print("num:", el)
-# print("got it")
+ 
 
 # ADD
 # num = int(input("enter a number: "))
@@ -93,6 +90,51 @@
 #     c = a + b
 #     print(a)
 #     c += 0
+#
+# even and odd append
+# num = [1,2,3,4,5,6,7,8,9]
+# odd = []
+# even= []
+# for el in num:
+#     if el % 2 == 0:
+#         even.append(el)
+#     else:
+#         odd.append(el)
+#         print(odd)
+#         print(even)
+
+# import random
+# list = []
+# list.append(random.randrange(5,45))
+# list.append(random.randrange(5,34))
+# print(list)
+
+
+# how to remove item from a dictionary
+# dict = {
+#     "name": "Alice", 
+#     "age": 30
+#         }
+# dict.update({"age": 45,
+#               "name": "",
+#               "score": 90})
+# del dict["name"]
+# del dict["age"]
+# print(dict)
+
+
+
+
+
+
+
+
+
+
+
+   
+
+         
 
 
 

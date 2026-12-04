@@ -9,7 +9,7 @@
 #     print(el*n)
 
 # phrase = ("big", "wet", "soft")
-# part = ("dick", "pussy", "boobss")
+# part = ("balon", "wafley", "kite")
 # for x in phrase:
 #     for y in part:
 #         print(x,y)
