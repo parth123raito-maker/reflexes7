@@ -27,8 +27,7 @@ Topics:
 - Basics: variables, data types, input/output, operators
 - Control flow: conditions, loops
 - Data structures: strings, lists, tuples, sets, dictionaries
-- Functions: arguments, recursion, lambda
-- OOP: classes, objects, inheritance, polymorphism
+- Functions: arguments, recursion, lambda.
 - More: modules, file handling, exception handling
 
 
@@ -46,7 +45,7 @@ C LANGUAGE (COMING SOON)
 ROADMAP
 
 [Done] Create the repository
-[Pending] Upload all Python codes
+[Done] Upload all Python codes, will be uploaded until Jan'27
 [Pending] Start C programming
 [Pending] Build mini projects
 
