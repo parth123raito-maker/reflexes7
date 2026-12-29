@@ -1,23 +1,10 @@
-# list1 = [1,2,3]
-# list2 = [4,5,6]
-# list = list1 + list2
-#  print(list)
-
-# cities = ["pune","bombay","delhi","gurgaon"]
-# country = ["india","usa","germany","uk","japan","russ"]
-# def print_len(list):
-#     print(len(list))
-
-# print_len(cities)
-
-
-
-# def calc_fact(n):
+# def fact_is(n):
 #     fact = 1
-#     for i in range(1,n+1):
-#         fact *= i
-#     print(fact)
-# calc_fact(5)     
+#     for el in range(1,n+1):
+#         fact *= el
+#     return fact
+# fact = fact_is(4)
+# print(fact)      
 
 
 # def converter(usd):
@@ -26,15 +13,17 @@
 # converter(10)    
 
 
-
 # def show_info(name, age):
 #     print(f"my name is {name} and my age is {age}!")
 # show_info("krisha", 20)
 # show_info("krish", 200)
 
 
-# def str_is(n):
-#     print(n.upper())
+# def str_upper(str):
+#     return str.capitalize()
+# string_is = str_upper("pArTH")
+# print(string_is)
+
 
 # str_is("program")
 # str_is("hello")   
@@ -44,29 +33,6 @@
 #     print(f"{fname} {lname}")
 
 # full_name("parth", "sawadatkar")
-
-
-# vowel count and canso
-# def countvow(string):
-#     vowels = "aeiouAEIOU"
-#     vowelscount = 0
-#     cansocount = 0
-#     for eachchar in string:
-#         if eachchar in vowels:
-#             vowelscount += 1
-#         else:
-#             cansocount += 1
-
-#     return vowelscount, cansocount
-# string = input("enter name: ")
-# print(countvow(string))
-
-# a1 = int(input("enter 1st sum: "))
-# a2  = int(input("enter 2nd sum: "))
-# def calc_sum(a1, a2):
-#     sum = a1 + a2
-#     print(sum)
-# calc_sum(a1,a2)
 
 
 # def enter_name(name):
@@ -81,103 +47,159 @@
 
 
 # def even_odd(n):
-#     if n % 2 == 0:
-#         print("its even:", n)
+#     if(n % 2 == 0):
+#         return("even>", n)
 #     else:
-#         print("its odd:", n)
-# even_odd(799)
+#         return("odd>", n)
+# number_is = even_odd(1655)
+# print(number_is)    
 
 
-# def cubic_is(n):
-#     return(n**3)
-# print(cubic_is(4))
+# def cube_off(a):
+#     cube = (a ** 3)
+#     return cube
+# cubic = cube_of(6)
+# print(cubic)
+
+
+# def updated_is(num):
+#     num = num + 10
+#     return num
+# updated_value = updated_is(896)
+# print(updated_value)
+
+
+# def func_is(n):
+#     if(n == 0):
+#         return 0
+#     elif(n >= 1):
+#         return n
+#     else:
+#         return "number is wrong"
+# number = func_is(89)
+# print(number)
 
 
 
-# def update_val(x):
-#     x = x + 10
-#     print(x)
-
-# update_val(20)
-
-
-# def func(n):
-#     if n <=0:
-#         return "zero"
-#     return "value=" , n
-# print(func(56))
-
-
-
-# def vowels_cansocount(str):
+# def vowels_count(str):
+#     vowels = "aeiouAEIOU"
 #     vowelscount = 0
-#     consocount = 0
-#     vowels = "AEIOUaeiou"
-#     for eachchar in str:
-#         if eachchar in vowels:
+#     cansocount = 0
+#     for el in str:
+#         if el in vowels:
 #             vowelscount += 1
 #         else:
-#             consocount += 1
-#     return vowelscount, consocount
-# str = input("enter name: ")
-# print(vowels_cansocount(str))
+#             cansocount += 1
+#     return vowelscount, cansocount
+# input_is= vowels_count("programming")
+# print(input_is) 
 
 
-
-# def calc_avg(a,b):
-#     avg = (a+b)/2
-#     print(avg)
-# calc_avg(9,21) 
-
-
+# def calc_avg(a,b,c):
+#     avg = (a+b+c)/3
+#     return avg
+# average = calc_avg(70,80,90)
+# print(average)
 
 
-# def which_larger(a,b):
-#     if a>b:
-#         print("a is large")
+# def great_is(a,b):
+#     if a > b :
+#         return a
 #     else:
-#         print("b is large")
-# which_larger(10,89)
-
-
+#         return b 
+# great = great_is(80,90)
+# print("great is:", great)
 
 
 # Write get_initials(first_name, last_name) that returns the first letter of each name, in uppercase.
-
 # def get_initials(fname, lname):
 #     print(fname.capitalize(), lname.capitalize())
 # get_initials("parth", "sawadatkar")    
     
-
-
 
 # def int_name(str):
 #     print(str.replace(" ", ""))
 # int_name("rudra is gay")  
 
 
-# minimmum is
 # numbers = [78,69,9,99]
-# def list_is(numbers):
-#     print(numbers.sort(reverse = True))
-#     print(numbers[-1])
-# list_is(numbers)
+# def min_is():
+#     numbers.sort()
+#     print("minimum is:", numbers[2])
+# min_is()
 
-# def calc_prod(a, b):
-#     prod = a*b
-#     print("prod:", prod)
+
+# list1 = ["apple","banana",90,78,"anjir"]
+# list2 = ["hey", "you", "know", 78, "messi", 456]
+# def calc_len():
+#     return len(list1), len(list2)
+# length = calc_len()
+# print(length)
+# 
+# 
+# def calc_prod(a,b=90):
+#     prod = a * b
 #     return prod
-# calc_prod(20, 7)
-# 
-# def calc_leng(list):
-#     print("length is:", len(list))
-#     return len(list)
-# list = calc_leng([2, 3, 4 ,5, 10, 56, 100])
-# 
-# cities = ["Delhi", "Mumbai", "Pune", "pogo"]
-# def print_len(list):
-#  print(len(list))
-# print(cities[0:4])
-# print_len(cities)
-# 
-# print("hello\npa\"r\"th")
+# into = calc_prod(7)
+# print(into)
+
+
+# def greet(name):
+#     return(f"good morning {name}")
+# naav = greet("krish")
+# print(naav)
+
+
+# reverse the string
+# def str_is(str):
+#     for char in reversed(str):
+#         print(char)
+# str = input("enter string: ")
+# str_is(str)
+
+
+# def show_info(name,marks):
+#  if(70<marks<100):
+#   return("name is",  name,"bro is:" "pass, & his marks is" , marks)
+#  else:
+#   return("name is",  name,"bro is:" "FAILED, & his marks is" , marks)
+# info = show_info("parth", 56)
+# print(info)
+
+
+# def radius_is(n):
+#     pi = 3.14
+#     area = (pi * (n ** 2))
+#     circumcircle = (2 * pi * n)
+#     return area, circumcircle
+# radius = radius_is(10)
+# print(radius)
+
+
+# def str_is(n):
+#     return n.count("y")
+# str = str_is("pyyyython")        
+# print(str)  
+
+
+# def dict_is(dict):
+#     dict = {
+#         "name" : "parth",
+#         "age" : 90,
+#         "score": {
+#             "phy": 89,
+#             "chem": 90,
+#             "math": 78,
+#         }    }
+#     return dict.keys(), dict.values(), dict.items()
+# dictionary = dict_is(dict)
+# print(dictionary)
+
+
+# def list_is(list):
+#      list = []
+#      for i in range(1,30):
+#        list.append(i**2)
+#      return list
+# listing = list_is(list)
+# print(listing)

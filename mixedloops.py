@@ -36,7 +36,6 @@
 # num = (1, 2, ,3, 0)
 # for numb in reversed(num):
 #     print(numb, end = " ")
-
 # 
 # addition
 # add = 0
@@ -80,17 +79,14 @@
 # print(text.replace("M", "X"))
 # print(text.upper())
 # print(text.capitalize())
-
+# 
 # conditons sAtisfy
 # num = (int(input("enter a number: ")))
 # if 10 <= num <= 50 and num % 5 == 0:
 #     print("its betwn range and divisible")
 # else:
 #     print("not satisfy")
-
-# Write a Python program to generate a random integer between 1 and 100, inclusive. Ask the
-# user to enter a number and display the generated number and the absolute difference
-# between the two numbers.
+# 
 # import random
 # num = random.randint(1,100)
 # num2 = int(input("enter number : "))
@@ -117,16 +113,11 @@
 # for el in reversed(num):
 #     print(el, end = " ")
 
-# 
 # nums = (1,2,4,6,11,20)
 # for el in nums:
 #     # print(el ** 2)
 #     print(el, end = "  ")
-
 # 
-# for i in range(1,16,2):
-#     print(i)
-
 # pairing of two loops
 # fruits = ("apple", "strawberry", "mango")
 # vegies = ("palak", "paneer", "potato") 
@@ -140,7 +131,6 @@
 # for num in numbers:
 #     if num > 0:
 #         positive_count += 1
-# 
 #         print("count:", positive_count)    
 # 
 # 
@@ -223,7 +213,6 @@
 # print("Number:", number)
 # print("Square root:", result)
 
-
 # for num in range(1,21):
 #     if num % 3 == 0:
 #         continue
@@ -279,7 +268,6 @@
 # else:
 #  print("invalid date")   
 
-
 # average to first n numbers
 # avg = 0
 # for el in range(1,11):
@@ -306,7 +294,6 @@
 #         odds.append(i)
 # print(evens)
 # print(odds)  
-
 
 # escape sequences[\n,\r,\t,\b,\',\",\\]
 # a = "\n\"hello\"\n world"

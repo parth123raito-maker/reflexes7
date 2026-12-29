@@ -163,11 +163,8 @@
 # # h2 = int(input("Enter 2nd hours: "))
 # # m2 = int(input("Enter 2nd minutes: "))
 # # s2 = int(input("Enter 2nd seconds: "))
-
-# # Convert both times to minutes, then find the absolute difference.
 # # t1 = h1 * 60 + m1 + s1 / 60
 # # t2 = h2 * 60 + m2 + s2 / 60
-
 # # time_diff = abs(t2 - t1)
 # # print("Time difference in minutes =", time_diff)
 # 000
@@ -216,24 +213,18 @@
 # set2 = {"9.0"}
 # print(set1.union(set2))
 # 000
-# subjects = {"python", "java", "C++", "python", "javascript",
-# "java", "python", "java", "C++", "C"}
+# subjects = {"python", "java", "C++", "python", "javascript","java", "python", "java", "C++", "C"}
 # print("Classrooms needed:", len(subjects))
 # 
 # 000
 # movies = []
-
 # movies.append(input("Enter first movie: "))
 # movies.append(input("Enter second movie: "))
 # movies.append(input("Enter third movie: "))
-
 # print(movies)
-# 000
-
+# 
 # import math
-# print(math.sin((math.pi/6)))
-# 000
-
+# print(math.sin((math.pi/6))
 # 000
 # # a = input("Enter your name: ")
 # # print("length:", len(a))
