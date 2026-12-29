@@ -21,7 +21,7 @@ PYTHON
 
 My Python practice codes, covering the language from the basics onwards.
 
-All Python codes will be uploaded before 1 January 2027.
+All Python codes will be uploaded before 31st January 2027.
 
 Topics:
 - Basics: variables, data types, input/output, operators
@@ -40,12 +40,13 @@ C LANGUAGE (COMING SOON)
 - Pointers
 - Structures
 - File handling
-
+- DSA
+- OOPS
 
 ROADMAP
 
 [Done] Create the repository
-[Done] Upload all Python codes, will be uploaded until Jan'27
+[Done] Upload all Python codes, will be uploaded until FEB'27
 [Pending] Start C programming
 [Pending] Build mini projects
 
